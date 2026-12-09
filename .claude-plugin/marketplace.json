@@ -11,7 +11,7 @@
       "name": "vitark-legal-research",
       "source": "./plugins/vitark-legal-research",
       "description": "Indian judgments, tribunal decisions and statutory text through Vitark MCP, with skills for research, old and new code sections, citation checks and case briefs.",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "license": "MIT",
       "homepage": "https://vitark.ai/claude",
       "repository": "https://github.com/bytetrivia/vitark-claude-plugin",
